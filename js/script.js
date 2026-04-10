@@ -5,7 +5,7 @@ const maxTentativas = 5;
 iniciarJogo();
 
 function iniciarJogo() {
-    numeroSecreto = Math.floor(Math.random() * 50) + 1;
+    numeroSecreto = Math.floor(Math.random() * 10) + 1;
     tentativas = 0;
 
     document.getElementById("mensagem").innerText = "";
@@ -21,7 +21,7 @@ function verificar() {
     let mensagem = document.getElementById("mensagem");
     let tentativasTexto = document.getElementById("tentativas");
 
-    if (valor < 1 || valor > 50) {
+    if (valor < 1 || valor > 10) {
         mensagem.innerText = "⚠️ Digite um número válido!";
         return;
     }
